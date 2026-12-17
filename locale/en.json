@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Image generation",
+    "description": "Connect any image model: a per-session 'Image' toggle beside the composer skills button (grey = off, never generates; blue = on, intent-based), gallery cards with official image previews, tool results carrying image attachments, and a settings page with protocol selection.",
+    "detail": "docs/DETAIL.md"
+  }
+}

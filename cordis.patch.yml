@@ -1,0 +1,17 @@
+- insert:
+    - id: dsh-image-engine
+      name: 'dsh-image-engine'
+      config:
+        baseUrl: 'https://tokenhub.tencentmaas.com'
+        path: '/v1/wand/hunyuan-image/v35-generation'
+        protocol: 'messages'
+        model: 'hy-image-v3.5-preview'
+        apiKey: ''
+        aspect: '16:9'
+        count: 1
+        quality: 'high'
+        format: 'png'
+        promptLocale: 'zh'
+        concurrency: 1
+        maxQueue: 8
+        timeoutMs: 300000

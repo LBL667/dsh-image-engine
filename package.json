@@ -1,0 +1,28 @@
+{
+  "name": "dsh-image-engine",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Image generation engine for DSH: gated model tool (per-session switch), gallery cards with official image preview, settings page, protocol auto-detection for Hunyuan messages endpoints.",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "locale",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "immediately": true, "inject": [] }
+  }
+}
