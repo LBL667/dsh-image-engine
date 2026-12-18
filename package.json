@@ -19,6 +19,7 @@
     "locale",
     "docs",
     "icon.svg",
+    "screenshots.json",
     "cordis.patch.yml"
   ],
   "dsh": {

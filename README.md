@@ -4,6 +4,11 @@ Image generation engine for DSH: connect any image-model endpoint and give the a
 
 图像生成引擎：接入任意生图端点，给 Agent 一个带开关、带图廊预览的生图工具。
 
+![Generation result and composer image switch](assets/screenshot-generation.png)
+
+![Settings page](assets/screenshot-settings.png)
+
+
 ## What it does / 功能
 
 - **Per-session image switch / 按会话的图片开关**：输入框「技能」按钮右侧的「图片」开关（order 120）。灰色 = 关闭（工具从当步工具表移除、`tools.guard` 拒绝调用、系统提示明确禁止生成，三层保证不出图）；蓝色 = 开启（按意图识别，确实缺图才调用）。状态按会话存在 `~/.dsh/.dsh-image-engine/switches.json`，切会话互不影响，重启保留。

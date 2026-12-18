@@ -11,7 +11,7 @@
  * 已移除：侧边栏「图片」入口与 main 面板（用户要求删掉，打不开也没必要）。
  */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-image-engine',
+  id: 'dsh-image-engine',
   factory (require) {
     const React = require('react')
     const h = React.createElement
